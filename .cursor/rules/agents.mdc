@@ -5,4 +5,4 @@ alwaysApply: true
 
 # Agents
 
-Read [`AGENTS.md`](../../AGENTS.md). **Go-live:** `git push iad1 HEAD:main` → gitlab → poll **`/api/sync/mesh/songwalker-library`**. Keep **`index.json`** trees consistent when adding libraries.
+Read [`AGENTS.md`](../../AGENTS.md). **Go-live:** `git push pub1 HEAD:main` → gitlab → poll **`/api/sync/mesh/songwalker-library`**. Keep **`index.json`** trees consistent when adding libraries.
