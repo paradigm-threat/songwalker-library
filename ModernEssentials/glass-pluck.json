@@ -1,0 +1,49 @@
+{
+  "format": "songwalker-preset",
+  "version": 1,
+  "name": "Glass Pluck",
+  "category": "composite",
+  "tags": [
+    "pluck",
+    "keys",
+    "bright"
+  ],
+  "metadata": {
+    "author": "CleverTree",
+    "license": "CC0-1.0",
+    "description": "A pointed triangle transient over a short sine body.",
+    "source": "https://gitlab.com/clevertree/songwalker-library"
+  },
+  "node": {
+    "type": "composite",
+    "mode": "layer",
+    "children": [
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "triangle",
+          "mixer": 0.29,
+          "envelope": {
+            "attack": 0.003,
+            "decay": 0.17,
+            "sustain": 0.12,
+            "release": 0.25
+          }
+        }
+      },
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "sine",
+          "mixer": 0.21,
+          "envelope": {
+            "attack": 0.009,
+            "decay": 0.27,
+            "sustain": 0.17,
+            "release": 0.34
+          }
+        }
+      }
+    ]
+  }
+}

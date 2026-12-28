@@ -1,0 +1,51 @@
+{
+  "format": "songwalker-preset",
+  "version": 1,
+  "name": "Warm Drift",
+  "category": "composite",
+  "tags": [
+    "pad",
+    "sleep",
+    "warm"
+  ],
+  "metadata": {
+    "author": "CleverTree",
+    "license": "CC0-1.0",
+    "description": "A gentle overlapping pad with slow attack and a quiet foundation.",
+    "source": "https://gitlab.com/clevertree/songwalker-library"
+  },
+  "node": {
+    "type": "composite",
+    "mode": "layer",
+    "children": [
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "triangle",
+          "mixer": 0.18,
+          "envelope": {
+            "attack": 2.8,
+            "decay": 2,
+            "sustain": 0.68,
+            "release": 4.6
+          },
+          "detune": -3
+        }
+      },
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "sine",
+          "mixer": 0.24,
+          "envelope": {
+            "attack": 1.8,
+            "decay": 2.2,
+            "sustain": 0.81,
+            "release": 5.4
+          },
+          "detune": 2
+        }
+      }
+    ]
+  }
+}

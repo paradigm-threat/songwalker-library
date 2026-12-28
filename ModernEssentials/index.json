@@ -1,0 +1,119 @@
+{
+  "format": "songwalker-index",
+  "version": 1,
+  "name": "Modern Essentials",
+  "indexType": "library",
+  "entries": [
+    {
+      "type": "preset",
+      "name": "Round Sub",
+      "path": "round-sub.json",
+      "category": "composite",
+      "tags": [
+        "bass",
+        "warm",
+        "sub"
+      ]
+    },
+    {
+      "type": "preset",
+      "name": "Wide Poly",
+      "path": "wide-poly.json",
+      "category": "composite",
+      "tags": [
+        "keys",
+        "layer",
+        "retro"
+      ]
+    },
+    {
+      "type": "preset",
+      "name": "Glass Pluck",
+      "path": "glass-pluck.json",
+      "category": "composite",
+      "tags": [
+        "pluck",
+        "keys",
+        "bright"
+      ]
+    },
+    {
+      "type": "preset",
+      "name": "Focus Lead",
+      "path": "focus-lead.json",
+      "category": "composite",
+      "tags": [
+        "lead",
+        "retro",
+        "triangle"
+      ]
+    },
+    {
+      "type": "preset",
+      "name": "Warm Drift",
+      "path": "warm-drift.json",
+      "category": "composite",
+      "tags": [
+        "pad",
+        "sleep",
+        "warm"
+      ]
+    },
+    {
+      "type": "preset",
+      "name": "Cloud Choir",
+      "path": "cloud-choir.json",
+      "category": "composite",
+      "tags": [
+        "choir",
+        "pad",
+        "sleep"
+      ]
+    },
+    {
+      "type": "preset",
+      "name": "Warm Organ",
+      "path": "warm-organ.json",
+      "category": "synth",
+      "tags": [
+        "keys",
+        "organ",
+        "additive"
+      ]
+    },
+    {
+      "type": "preset",
+      "name": "Glass Bell",
+      "path": "glass-bell.json",
+      "category": "synth",
+      "tags": [
+        "bell",
+        "pluck",
+        "additive"
+      ]
+    },
+    {
+      "type": "preset",
+      "name": "Tidal Pad",
+      "path": "tidal-pad.json",
+      "category": "synth",
+      "tags": [
+        "pad",
+        "sleep",
+        "additive"
+      ]
+    }
+  ],
+  "integrity": {
+    "round-sub.json": "9b00e1ec3040d07100813f192130d6dc2358c08aee37990e7af87321f865dfcc",
+    "wide-poly.json": "2d383dd51e04ce770cc36e0b85ceb32b42f7847e1b6db647bdee04c6e03122f1",
+    "glass-pluck.json": "15929f69ec8526f7aa3f6331ed74b9834577df1e8fd23c0118137317ee47bb6e",
+    "focus-lead.json": "3eed75776429e411db3d5b80ad609f84730681c623f0c21a03ef2c47b6f17fda",
+    "warm-drift.json": "bbe0f575282e96c419c7695a9d693a805d92fedc707812c18602477d132eb8de",
+    "cloud-choir.json": "c2df343c44f89cd89bbe50885864992876e11027db6122045184a65b1eef02e0",
+    "warm-organ.json": "ba24c98e94327752eb0c0efe9694725ae018370c27e10a552d4a58cadcd75d4d",
+    "glass-bell.json": "7292371a1811759ba36f9211357be740aac92e77e518058c8475541b01abd6f0",
+    "tidal-pad.json": "bdd2ae6ff6833c568a21dfc11cffd87e0f69743dce8b244e75d6244d3b0ea0e5",
+    "mixes.json": "13688d91bb9e664bb33f2d6a8faa1c61e58f11b686aa602acc3586d2c97cb80c"
+  }
+}

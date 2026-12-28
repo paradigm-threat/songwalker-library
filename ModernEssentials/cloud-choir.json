@@ -1,0 +1,68 @@
+{
+  "format": "songwalker-preset",
+  "version": 1,
+  "name": "Cloud Choir",
+  "category": "composite",
+  "tags": [
+    "choir",
+    "pad",
+    "sleep"
+  ],
+  "metadata": {
+    "author": "CleverTree",
+    "license": "CC0-1.0",
+    "description": "A synthetic choir-like layer with staggered envelopes and understated motion.",
+    "source": "https://gitlab.com/clevertree/songwalker-library"
+  },
+  "node": {
+    "type": "composite",
+    "mode": "layer",
+    "children": [
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "sine",
+          "mixer": 0.23,
+          "envelope": {
+            "attack": 2.1,
+            "decay": 2.8,
+            "sustain": 0.84,
+            "release": 5.5
+          },
+          "detune": -1,
+          "lowpass": 1800,
+          "tremolo_rate": 0.16,
+          "tremolo_depth": 0.13
+        }
+      },
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "triangle",
+          "mixer": 0.13,
+          "envelope": {
+            "attack": 3.8,
+            "decay": 1.5,
+            "sustain": 0.63,
+            "release": 6.3
+          },
+          "detune": 2
+        }
+      },
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "sine",
+          "mixer": 0.08,
+          "envelope": {
+            "attack": 4.9,
+            "decay": 2.9,
+            "sustain": 0.55,
+            "release": 7.4
+          },
+          "detune": 4
+        }
+      }
+    ]
+  }
+}

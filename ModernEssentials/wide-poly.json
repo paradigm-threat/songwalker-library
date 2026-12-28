@@ -1,0 +1,53 @@
+{
+  "format": "songwalker-preset",
+  "version": 1,
+  "name": "Wide Poly",
+  "category": "composite",
+  "tags": [
+    "keys",
+    "layer",
+    "retro"
+  ],
+  "metadata": {
+    "author": "CleverTree",
+    "license": "CC0-1.0",
+    "description": "Soft detuning and contrasting envelopes on a two-oscillator poly.",
+    "source": "https://gitlab.com/clevertree/songwalker-library"
+  },
+  "node": {
+    "type": "composite",
+    "mode": "layer",
+    "children": [
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "sawtooth",
+          "mixer": 0.22,
+          "envelope": {
+            "attack": 0.075,
+            "decay": 0.26,
+            "sustain": 0.56,
+            "release": 0.42
+          },
+          "detune": -4,
+          "lowpass": 4400,
+          "highpass": 95
+        }
+      },
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "triangle",
+          "mixer": 0.27,
+          "envelope": {
+            "attack": 0.11,
+            "decay": 0.32,
+            "sustain": 0.65,
+            "release": 0.6
+          },
+          "detune": 5
+        }
+      }
+    ]
+  }
+}
