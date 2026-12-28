@@ -35,7 +35,7 @@
             "type": "external",
             "url": "zone_C2.mp3",
             "codec": "mp3",
-            "sha256": "cbafda18caa8193b"
+            "sha256": "cbafda18caa8193b5673e624f2dcb3a463b8bb36c7fb592e89b2b1e40156900b"
           }
         },
         {
@@ -52,7 +52,7 @@
             "type": "external",
             "url": "zone_D2.mp3",
             "codec": "mp3",
-            "sha256": "afd149f099abc286"
+            "sha256": "afd149f099abc28686ea6a8a761e5d99e873e83b55a55c25bf8799d36c475801"
           }
         },
         {
@@ -69,7 +69,7 @@
             "type": "external",
             "url": "zone_G2.mp3",
             "codec": "mp3",
-            "sha256": "7f5bbf0153ddaa73"
+            "sha256": "7f5bbf0153ddaa738f2af38fad2bc0fed3eef533607273940e087f245571e09d"
           }
         }
       ]
