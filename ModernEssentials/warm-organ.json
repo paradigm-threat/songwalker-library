@@ -1,0 +1,38 @@
+{
+  "format": "songwalker-preset",
+  "version": 1,
+  "name": "Warm Organ",
+  "category": "synth",
+  "tags": [
+    "keys",
+    "organ",
+    "additive"
+  ],
+  "metadata": {
+    "author": "CleverTree",
+    "license": "CC0-1.0",
+    "description": "A clear fundamental with low harmonic levels for sustained chords.",
+    "source": "https://gitlab.com/clevertree/songwalker-library"
+  },
+  "node": {
+    "type": "oscillator",
+    "config": {
+      "waveform": "additive",
+      "mixer": 0.4,
+      "envelope": {
+        "attack": 0.03,
+        "decay": 0.22,
+        "sustain": 0.85,
+        "release": 0.29
+      },
+      "partials": [
+        1,
+        0.61,
+        0.33,
+        0.12,
+        0.06
+      ],
+      "brightness": 0.85
+    }
+  }
+}

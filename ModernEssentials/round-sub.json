@@ -1,0 +1,49 @@
+{
+  "format": "songwalker-preset",
+  "version": 1,
+  "name": "Round Sub",
+  "category": "composite",
+  "tags": [
+    "bass",
+    "warm",
+    "sub"
+  ],
+  "metadata": {
+    "author": "CleverTree",
+    "license": "CC0-1.0",
+    "description": "A focused sine sub with a quiet triangle for definition.",
+    "source": "https://gitlab.com/clevertree/songwalker-library"
+  },
+  "node": {
+    "type": "composite",
+    "mode": "layer",
+    "children": [
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "sine",
+          "mixer": 0.54,
+          "envelope": {
+            "attack": 0.008,
+            "decay": 0.18,
+            "sustain": 0.8,
+            "release": 0.16
+          }
+        }
+      },
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "triangle",
+          "mixer": 0.12,
+          "envelope": {
+            "attack": 0.012,
+            "decay": 0.23,
+            "sustain": 0.65,
+            "release": 0.2
+          }
+        }
+      }
+    ]
+  }
+}

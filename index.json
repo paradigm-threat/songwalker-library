@@ -6,6 +6,13 @@
   "entries": [
     {
       "type": "index",
+      "name": "Modern Essentials",
+      "path": "ModernEssentials/index.json",
+      "description": "Original Songwalker synths, additive instruments and mix recipes",
+      "presetCount": 9
+    },
+    {
+      "type": "index",
       "name": "Acoustic Guitar",
       "path": "Acoustic_Guitar/index.json",
       "description": "Acoustic Guitar soundfont",

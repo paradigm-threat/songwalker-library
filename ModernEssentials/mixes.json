@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "name": "Short Room",
+      "settings": {
+        "song.roomMix": 0.075
+      }
+    },
+    {
+      "name": "Slow Chorus",
+      "settings": {
+        "song.chorusMix": 0.1
+      }
+    },
+    {
+      "name": "Soft Echo",
+      "settings": {
+        "song.delayMix": 0.1
+      }
+    },
+    {
+      "name": "Gentle Glue",
+      "settings": {
+        "song.compressorThreshold": -18
+      }
+    }
+  ]
+}

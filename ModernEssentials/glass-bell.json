@@ -1,0 +1,41 @@
+{
+  "format": "songwalker-preset",
+  "version": 1,
+  "name": "Glass Bell",
+  "category": "synth",
+  "tags": [
+    "bell",
+    "pluck",
+    "additive"
+  ],
+  "metadata": {
+    "author": "CleverTree",
+    "license": "CC0-1.0",
+    "description": "A quiet bell with sparse upper harmonics and a longer release.",
+    "source": "https://gitlab.com/clevertree/songwalker-library"
+  },
+  "node": {
+    "type": "oscillator",
+    "config": {
+      "waveform": "additive",
+      "mixer": 0.39,
+      "envelope": {
+        "attack": 0.006,
+        "decay": 0.38,
+        "sustain": 0.19,
+        "release": 1.85
+      },
+      "partials": [
+        1,
+        0,
+        0.26,
+        0.08,
+        0.18,
+        0,
+        0.1,
+        0.03
+      ],
+      "brightness": 0.9
+    }
+  }
+}

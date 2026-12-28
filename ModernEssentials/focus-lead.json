@@ -1,0 +1,50 @@
+{
+  "format": "songwalker-preset",
+  "version": 1,
+  "name": "Focus Lead",
+  "category": "composite",
+  "tags": [
+    "lead",
+    "retro",
+    "triangle"
+  ],
+  "metadata": {
+    "author": "CleverTree",
+    "license": "CC0-1.0",
+    "description": "A stable lead with a trace of pulse for articulation.",
+    "source": "https://gitlab.com/clevertree/songwalker-library"
+  },
+  "node": {
+    "type": "composite",
+    "mode": "layer",
+    "children": [
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "triangle",
+          "mixer": 0.44,
+          "envelope": {
+            "attack": 0.013,
+            "decay": 0.22,
+            "sustain": 0.77,
+            "release": 0.23
+          }
+        }
+      },
+      {
+        "type": "oscillator",
+        "config": {
+          "waveform": "square",
+          "mixer": 0.08,
+          "envelope": {
+            "attack": 0.028,
+            "decay": 0.12,
+            "sustain": 0.52,
+            "release": 0.17
+          },
+          "detune": 3
+        }
+      }
+    ]
+  }
+}

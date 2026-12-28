@@ -1,0 +1,39 @@
+{
+  "format": "songwalker-preset",
+  "version": 1,
+  "name": "Tidal Pad",
+  "category": "synth",
+  "tags": [
+    "pad",
+    "sleep",
+    "additive"
+  ],
+  "metadata": {
+    "author": "CleverTree",
+    "license": "CC0-1.0",
+    "description": "A warm additive layer with a long overlap. Set the song tuning to 432 Hz for sleep use.",
+    "source": "https://gitlab.com/clevertree/songwalker-library"
+  },
+  "node": {
+    "type": "oscillator",
+    "config": {
+      "waveform": "additive",
+      "mixer": 0.33,
+      "envelope": {
+        "attack": 3.2,
+        "decay": 2.8,
+        "sustain": 0.68,
+        "release": 6.4
+      },
+      "partials": [
+        1,
+        0.27,
+        0.2,
+        0.045,
+        0,
+        0.035
+      ],
+      "brightness": 0.66
+    }
+  }
+}
