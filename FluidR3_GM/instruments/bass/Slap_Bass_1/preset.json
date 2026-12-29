@@ -36,7 +36,7 @@
             "type": "external",
             "url": "zone_Eb1.mp3",
             "codec": "mp3",
-            "sha256": "3dfec0623b2629c5"
+            "sha256": "3dfec0623b2629c5c012afea7c8bbedbc096e34e49187e94cc38c37b27afbece"
           },
           "loop": {
             "start": 111363,
@@ -57,7 +57,7 @@
             "type": "external",
             "url": "zone_Gb1.mp3",
             "codec": "mp3",
-            "sha256": "155330593d1749bb"
+            "sha256": "155330593d1749bb90c286857a3fb7203d9f228357b39b54e7d337d070a89a54"
           },
           "loop": {
             "start": 100452,
@@ -78,7 +78,7 @@
             "type": "external",
             "url": "zone_Ab1.mp3",
             "codec": "mp3",
-            "sha256": "cd458c6e0bdca426"
+            "sha256": "cd458c6e0bdca426f2116fcc8e852b74f290f9f9b9082b53b246e2af0e50fab3"
           },
           "loop": {
             "start": 129113,
@@ -99,7 +99,7 @@
             "type": "external",
             "url": "zone_B1.mp3",
             "codec": "mp3",
-            "sha256": "6f696924c6e2acb2"
+            "sha256": "6f696924c6e2acb25e1c75208552565ae42e19eb7284bd3587154b3d4ce65baa"
           },
           "loop": {
             "start": 117978,
@@ -120,7 +120,7 @@
             "type": "external",
             "url": "zone_C2.mp3",
             "codec": "mp3",
-            "sha256": "953d0da0b49dd876"
+            "sha256": "953d0da0b49dd8768c985e9b4631a9ba4de617c9f2c1ef3685558021e9f57b0b"
           },
           "loop": {
             "start": 129650,
@@ -141,7 +141,7 @@
             "type": "external",
             "url": "zone_D2.mp3",
             "codec": "mp3",
-            "sha256": "11c555116437896d"
+            "sha256": "11c555116437896dde2af19b446a0d3bb91c4022d352cb971221ded316dae753"
           },
           "loop": {
             "start": 115216,
@@ -162,7 +162,7 @@
             "type": "external",
             "url": "zone_E2.mp3",
             "codec": "mp3",
-            "sha256": "d7daa64f63da40d4"
+            "sha256": "d7daa64f63da40d418e15ea6ad1861f91fd963507d08833b1c13d37911626810"
           },
           "loop": {
             "start": 123053,
@@ -183,7 +183,7 @@
             "type": "external",
             "url": "zone_Gb2.mp3",
             "codec": "mp3",
-            "sha256": "1c3b3ce45ead1daf"
+            "sha256": "1c3b3ce45ead1daf89efce5ca6edaf456a476d7cada75c02a989f840dab2a871"
           },
           "loop": {
             "start": 111174,
@@ -204,7 +204,7 @@
             "type": "external",
             "url": "zone_C3.mp3",
             "codec": "mp3",
-            "sha256": "9d9a2103e3306886"
+            "sha256": "9d9a2103e3306886430770000d0b07d9801a556acf70b272e33cce0fe757ac4c"
           },
           "loop": {
             "start": 106070,
