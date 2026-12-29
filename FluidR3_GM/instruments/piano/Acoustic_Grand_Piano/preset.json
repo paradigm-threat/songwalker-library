@@ -386,7 +386,7 @@
           },
           "pitch": {
             "rootNote": 99,
-            "fineTuneCents": 0
+            "fineTuneCents": 16.0
           },
           "sampleRate": 32000,
           "audio": {
@@ -407,7 +407,7 @@
           },
           "pitch": {
             "rootNote": 104,
-            "fineTuneCents": 0
+            "fineTuneCents": 21.7
           },
           "sampleRate": 32000,
           "audio": {
@@ -428,7 +428,7 @@
           },
           "pitch": {
             "rootNote": 108,
-            "fineTuneCents": 0
+            "fineTuneCents": 26.7
           },
           "sampleRate": 32000,
           "audio": {
